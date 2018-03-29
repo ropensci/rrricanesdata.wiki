@@ -4,8 +4,4 @@ In `rrricanesdata` project:
  + Commit changes to GitHub
 2. Rebuild package with `devtools::build()`
 
-In `drat` repository:
-
-1. Run `drat::insertPackage([pkg_path], ".")` where `pkg_path` is file path to package tarball
-2. Commit drat changes
-
+Changes pushed to the master branch will update the drat repository automatically via travis.
